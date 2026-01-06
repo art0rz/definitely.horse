@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>definitely.horse</title>
+  </head>
+  <body>
+    <div id="loading" class="loading" role="status" aria-live="polite">
+      <div>Loading model… <span id="progress_label">0%</span></div>
+      <div id="progress" class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+        <div id="progress_bar" class="progress__bar"></div>
+      </div>
+    </div>
+
+    <main id="app" hidden>
+      <h1>definitely.horse</h1>
+      <p>Upload an image. We will do a very questionable classification and decide if it is a horse.</p>
+
+      <div class="row">
+        <input id="file" type="file" accept="image/*" />
+        <span id="status" class="pill">Loading model…</span>
+      </div>
+
+      <div style="margin-top: 16px;" id="preview_container">
+        <img id="preview" alt="" />
+      </div>
+
+      <h2>Verdict</h2>
+      <div id="verdict" class="pill">No image yet.</div>
+
+      <div class="footnote">
+        <p>Free for individuals. Teams/enterprise: <a href="mailto:sales@definitely.horse">sales@definitely.horse</a>.</p>
+        <p>© <a href="https://mergeconficts.io">Merge Conflicts AB Stockholm</a>.</p>
+      </div>
+    </main>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
