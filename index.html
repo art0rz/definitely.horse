@@ -16,7 +16,7 @@
 
     <main id="app" hidden>
       <h1>definitely.horse</h1>
-      <p>Upload an image. We will do a very questionable classification and decide if it is a horse.</p>
+      <p>Upload an image. We will do our very best to detect a horse.</p>
 
       <div class="row">
         <input id="file" type="file" accept="image/*" />
@@ -31,11 +31,20 @@
       <div id="verdict" class="pill">No image yet.</div>
 
       <div class="footnote">
-        <p>Free for individuals. Teams/enterprise: <a href="mailto:sales@definitely.horse">sales@definitely.horse</a>.</p>
-        <p>© <a href="https://mergeconficts.io">Merge Conflicts AB Stockholm</a>.</p>
+        <p>Free for individuals. Contact our sales team for teams/enterprise pricing: <a href="mailto:sales@definitely.horse">sales@definitely.horse</a>.</p>
       </div>
     </main>
 
     <script type="module" src="/src/main.ts"></script>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-Y9JMRSBTD1"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-Y9JMRSBTD1');
+    </script>
   </body>
 </html>
